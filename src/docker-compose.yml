@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  lab5-env:
+    build: .
+    container_name: lab5-tls-env
+    ports:
+      - "4443:4443"
+    volumes:
+      - .:/app
